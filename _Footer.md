@@ -1,0 +1,1 @@
+Generated from the [repository](https://github.com/TautvydasDerzinskas/vscode-html-to-css) docs and [website](https://tautvydasderzinskas.github.io/vscode-html-to-css/) — edit those, not the wiki. MIT licensed.
