@@ -48,6 +48,9 @@ In a `.css` file you get flat descendant selectors instead:
 }
 ```
 
+Class names and ids that CSS would misread, such as Tailwind's `md:flex`, `w-1/2` or `2xl`,
+are escaped: `.md\:flex`, `.w-1\/2`, `.\32 xl`.
+
 Clickable elements (`<a>`, `<button>`) also get state stubs:
 
 ```scss
